@@ -1,0 +1,7 @@
+screens/
+node_modules/
+.DS_Store
+# Private data must never be committed
+*.private.json
+*backup*.json
+lm1-private/

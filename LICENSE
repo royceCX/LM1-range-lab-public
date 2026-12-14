@@ -1,0 +1,57 @@
+LM1 Range Lab — Proprietary Licence
+
+Copyright (c) 2026 Jennifer Royce Magno. All rights reserved.
+
+Hosted app: https://roycecx.github.io/LM1-range-lab-public/
+Source repository: https://github.com/royceCX/LM1-range-lab-public
+
+1. PERMITTED USE
+   You may use the hosted app at the address above for your own personal,
+   non-commercial purposes (for example, to view and review your own golf
+   range sessions). No licence is granted to anything else.
+
+2. RESTRICTIONS
+   Without the prior written permission of the copyright holder you must not:
+   (a) copy, reproduce or mirror the code, design, text, layout, artwork or
+       other assets of this project;
+   (b) modify, adapt, translate, reverse engineer or create derivative works;
+   (c) redistribute, sublicense, sell, lend or otherwise make the code,
+       design or assets available to others, including by forking or cloning
+       the repository for the purpose of redistribution;
+   (d) host, rehost, embed or serve the app, or any part of it, from any
+       location other than the address above; or
+   (e) use the code, design or assets for any commercial purpose.
+
+3. GITHUB
+   This repository is public so that the hosted app can be served by GitHub
+   Pages. The GitHub Terms of Service allow other GitHub users to view and fork
+   public repositories within GitHub's own functionality; that allowance does
+   not grant you any of the rights restricted in section 2.
+
+4. THIRD-PARTY SOFTWARE AND FONTS
+   These components are not covered by section 2 and keep their own licences:
+   - Chart.js v4.4.7, (c) 2024 Chart.js Contributors, and @kurkle/color v0.3.2,
+     (c) 2023 Jukka Kurkela, both under the MIT License. Their notices are kept
+     in index.html next to the embedded library.
+   - DM Sans (Copyright 2014 The DM Sans Project Authors) and Barlow
+     Condensed (Copyright 2017 The Barlow Project Authors), both licensed
+     under the SIL Open Font License, Version 1.1 (https://openfontlicense.org),
+     embedded in index.html as a latin subset.
+
+5. TRADEMARKS
+   Shot Scope and LM1 are trademarks of their respective owner. This project is
+   an independent tool. It is not affiliated with, endorsed by or sponsored by
+   Shot Scope.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OF IT. Ball flights and heights
+   shown by the app are estimates, not measurements.
+
+7. PERMISSIONS
+   To request written permission for anything not allowed above, contact the
+   copyright holder through https://github.com/royceCX.
