@@ -281,8 +281,8 @@ footer.appfoot p{margin:0 auto 6px;max-width:760px;line-height:1.5}
 footer.appfoot a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-strong)}
 footer.appfoot a:hover{color:var(--text)}
 footer.appfoot .foot-row{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center;margin-top:12px}
-footer.appfoot a.coffee{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);border-radius:8px;padding:5px 11px;color:var(--muted);font-weight:600;letter-spacing:.02em}
-footer.appfoot a.coffee:hover{border-color:rgba(62,224,255,.4);color:var(--text)}
+footer.appfoot a.support-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);border-radius:8px;padding:5px 11px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+footer.appfoot a.support-btn:hover{border-color:rgba(62,224,255,.4);color:var(--text)}
 .modal p{margin:0 0 8px;font-size:13px;color:var(--muted);max-width:440px;line-height:1.5}
 .modal p strong{color:var(--text)}
 .modal .row{flex-wrap:wrap}
@@ -1000,7 +1000,8 @@ nav.tabs{flex-shrink:1}
     <p>Runs locally in your browser — no servers, no accounts, no tracking. Sessions stay on this device.</p>
     <p>Independent tool, not affiliated with or endorsed by Shot Scope. Shot Scope is a trademark of its owner. The LM1 does not record launch, spin or direction, so flight paths and ellipse width are estimates.</p>
     <div class="foot-row">
-      <a class="coffee" id="coffeeLink" href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3v2M12 3v2"/></svg>Buy me a coffee</a>
+      <!-- Support button (added only when SUPPORT_URL is set near the top of the script): -->
+      <a class="support-btn" id="supportLink" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3s-7.2-4.4-9.3-8.6C1.1 8.6 2.9 5 6.4 5c2 0 3.4 1 4.6 2.6l1 1.3 1-1.3C14.2 6 15.6 5 17.6 5c3.5 0 5.3 3.6 3.7 6.7-2.1 4.2-9.3 8.6-9.3 8.6z"/></svg>Support this project</a>
       <span>&copy; 2026 Jennifer Royce Magno. All rights reserved. · <a id="licenceLink" href="#" target="_blank" rel="noopener noreferrer">Licence</a> · Chart.js &copy; Chart.js Contributors (MIT)</span>
     </div>
   </footer>
@@ -1041,7 +1042,7 @@ nav.tabs{flex-shrink:1}
   "use strict";
 
   /* ---- Site settings — change these in one place ---- */
-  const BMC_URL = "https://buymeacoffee.com/REPLACE_ME";   // Buy Me a Coffee link (footer + README)
+  const SUPPORT_URL = "";   // Donate / support link (e.g. Ko-fi). Leave empty to hide the "Support this project" button.
   const REPO_URL = "https://github.com/royceCX/LM1-range-lab-public";
 
 
@@ -7340,7 +7341,17 @@ function renderSessionGrid() {
     $("#btnSample").onclick = loadSample;
     $("#btnExportJson2").onclick = exportAllJson;
     $("#btnClearDemo").onclick = clearDemoAndStart;
-    $("#coffeeLink").href = BMC_URL;
+    const supportLink = $("#supportLink");
+    const supportUrl = String(SUPPORT_URL || "").trim();
+    if (supportUrl && /^https?:\/\//i.test(supportUrl)) {
+      supportLink.href = supportUrl;
+      supportLink.target = "_blank";
+      supportLink.rel = "noopener";
+      supportLink.hidden = false;
+    } else {
+      supportLink.removeAttribute("href");
+      supportLink.hidden = true;
+    }
     $("#licenceLink").href = REPO_URL + "/blob/main/LICENSE";
     $("#btnExportJson").onclick = exportAllJson;
     $("#btnExportAll").onclick = exportAllJson;

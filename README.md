@@ -47,6 +47,4 @@ Copyright (c) 2026 Jennifer Royce Magno. All rights reserved.
 
 Personal, non-commercial use of the hosted app is welcome. Copying, modifying, redistributing, rehosting or commercial use of the code, design or assets needs prior written permission. Provided as is, without warranty. See [LICENSE](LICENSE). Chart.js (MIT) and the embedded fonts (SIL OFL 1.1) keep their own licences.
 
-## Support
-
-If it helps your practice, you can [buy me a coffee](https://buymeacoffee.com/REPLACE_ME).
+<!-- Support link goes here once it is set up, e.g.: If this is useful, you can [support this project](LINK). -->
